@@ -1,23 +1,15 @@
-Material 3 YouTube Music client for Android
+Mercury Music is a free, open-source, ad-free YouTube Music and local audio player for Android built with Kotlin, Jetpack Compose, Material 3, and AndroidX Media3. Maintained by Sednium Technologies as a redesigned GPL-3.0 fork of Metrolist.
 
 Features:
-
-- Play any song or video from YT Music
-- Background playback 
-- Personalized quick picks 
-- Library management 
-- Download and cache songs for offline playback
-- Search for songs, albums, artists, videos and playlists
-- Live lyrics 
-- YouTube Music account login support
-- Syncing of songs, artists, albums and playlists, from and to your account
-- Skip silence 
-- Import playlists 
-- Audio normalization 
-- Adjust tempo/pitch 
-- Local playlist management
-- Reorder songs in playlist or queue 
-- Light - Dark - black - Dynamic theme
-- Sleep timer
-- Material 3 
-- etc.
+- Ad-free YouTube Music streaming and background playback
+- AGSL Kawarp simplex noise dynamic shader background (Android 13+) with orbital canvas fallback
+- Upper-half portrait artwork dissolve into the player background
+- Floating frosted-glass Orbital Dock navigation powered by Haze
+- Offline audio caching and local storage library scanner with MP3 export
+- Multi-provider synced lyrics (BetterLyrics, LrcLib, KuGou, Paxsenix, LyricsPlus, Zemer, YouTubeSubtitle, YouTube)
+- Adaptive YouTube video downloader up to 4K (2160p) MP4
+- Public YouTube and Spotify playlist URL import
+- Hardware Dolby (E-AC-3, E-AC-3 JOC, AC-4) and Spatializer detection
+- Loudness normalization, silence skipping, crossfade, equalizer, and sleep timer
+- Listen Together shared playback rooms
+- Android Auto support

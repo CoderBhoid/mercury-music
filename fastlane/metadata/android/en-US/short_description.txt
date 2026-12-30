@@ -1,1 +1,1 @@
-Material 3 YouTube Music client for Android
+Ad-free open-source YouTube Music & local audio player with AGSL shaders

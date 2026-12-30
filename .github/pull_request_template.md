@@ -1,18 +1,15 @@
-## Problem
-<!-- Describe the issue or limitation this PR addresses  
-DO NOT PR NEW FEATURES, WE'RE ON A FEATURE FREEZE!!! -->
+## Summary
+<!-- Briefly describe what this PR changes and why. -->
 
-## Cause
-<!-- Explain the root cause of the problem -->
+## Type of change
+- [ ] Bug fix
+- [ ] Feature or UI enhancement
+- [ ] Refactor or performance improvement
+- [ ] Documentation or CI
 
-## Solution
-<!-- List the changes made to fix the issue -->
+## Verification
+<!-- List commands run (e.g. ./gradlew :app:assembleFossDebug, unit tests) and attach screenshots for UI changes. -->
 - 
 
-## Testing
-<!-- Describe how the changes were tested -->
-
-## Related Issues
-<!-- List any related issues or PRs -->
+## Related issues
 - Closes #
-- Related to #

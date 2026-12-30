@@ -1,0 +1,38 @@
+# Mercury Music
+
+> Open-source, ad-free YouTube Music and local audio player for Android (`com.sednium.mercury`), maintained by Sednium Technologies under GPL-3.0. Built with Kotlin 2.4.20, Jetpack Compose 1.12.1, Material 3, AndroidX Media3 1.10.1, Haze 1.5.3, and AGSL dynamic shaders. Redesigned fork of Metrolist.
+
+Mercury Music supports Android 8.0+ (`minSdk 26`, `targetSdk 36`, `compileSdk 37`) with `foss` (default), `gms` (Google Cast), and `izzy` (F-Droid compliant) build flavors. Internal Kotlin package namespace remains `com.metrolist.music`.
+
+## Documentation and releases
+
+- [README](https://github.com/CoderBhoid/mercury-music/blob/main/README.md): Overview, features, tech stack, build steps, and FAQ
+- [Latest Release](https://github.com/CoderBhoid/mercury-music/releases/latest): Current signed release APK (`Mercury-Music-v1.1-release.apk`, 28 MB, universal ABIs)
+- [AGENTS.md](https://github.com/CoderBhoid/mercury-music/blob/main/AGENTS.md): Build/test commands, hard rules, and UI invariants for coding agents
+- [CONTRIBUTING.md](https://github.com/CoderBhoid/mercury-music/blob/main/CONTRIBUTING.md): Branch, commit, and PR workflow
+- [SECURITY.md](https://github.com/CoderBhoid/mercury-music/blob/main/SECURITY.md): Vulnerability reporting instructions
+- [CODE_OF_CONDUCT.md](https://github.com/CoderBhoid/mercury-music/blob/main/CODE_OF_CONDUCT.md): Community conduct guidelines
+- [Architecture Decisions](https://github.com/CoderBhoid/mercury-music/blob/main/docs/DECISIONS.md): ADRs for Metrolist fork, package ID, Haze glass, and Orbital Dock
+- [Design Attribution](https://github.com/CoderBhoid/mercury-music/blob/main/docs/PERMISSION.md): Clean-room Obsidian visual inspiration and GPL-3.0 lineage
+- [License (GPL-3.0)](https://github.com/CoderBhoid/mercury-music/blob/main/LICENSE): GNU General Public License v3.0
+
+## Key source files
+
+- [MainActivity.kt](https://github.com/CoderBhoid/mercury-music/blob/main/app/src/main/kotlin/com/metrolist/music/MainActivity.kt): Root Activity, edge-to-edge UI, NavHost transitions
+- [DynamicBackgroundView.kt](https://github.com/CoderBhoid/mercury-music/blob/main/app/src/main/kotlin/com/metrolist/music/ui/component/DynamicBackgroundView.kt): Kawarp AGSL simplex noise domain-warping shader (API 33+) with canvas fallback
+- [Thumbnail.kt](https://github.com/CoderBhoid/mercury-music/blob/main/app/src/main/kotlin/com/metrolist/music/ui/player/Thumbnail.kt): Upper-half portrait artwork dissolve using `BlendMode.DstIn`
+- [AppNavigation.kt](https://github.com/CoderBhoid/mercury-music/blob/main/app/src/main/kotlin/com/metrolist/music/ui/component/AppNavigation.kt): Floating frosted-glass Orbital Dock navigation
+- [LyricsProviderRegistry.kt](https://github.com/CoderBhoid/mercury-music/blob/main/app/src/main/kotlin/com/metrolist/music/lyrics/LyricsProviderRegistry.kt): Registers BetterLyrics, LrcLib, KuGou, Paxsenix, LyricsPlus, Zemer, YouTubeSubtitle, and YouTube
+- [LocalMediaScreen.kt](https://github.com/CoderBhoid/mercury-music/blob/main/app/src/main/kotlin/com/metrolist/music/ui/screens/local/LocalMediaScreen.kt): Local audio library scanner and MP3 export
+- [YouTubeVideoDownloader.kt](https://github.com/CoderBhoid/mercury-music/blob/main/app/src/main/kotlin/com/metrolist/music/utils/YouTubeVideoDownloader.kt): Adaptive YouTube video downloader up to 4K / 2160p MP4
+- [PlaylistLinkImporter.kt](https://github.com/CoderBhoid/mercury-music/blob/main/app/src/main/kotlin/com/metrolist/music/utils/PlaylistLinkImporter.kt): Public YouTube and Spotify playlist URL importer
+- [DolbyDetector.kt](https://github.com/CoderBhoid/mercury-music/blob/main/app/src/main/kotlin/com/metrolist/music/utils/DolbyDetector.kt): Hardware E-AC-3, E-AC-3 JOC, AC-4, and Spatializer detection
+- [Updater.kt](https://github.com/CoderBhoid/mercury-music/blob/main/app/src/main/kotlin/com/metrolist/music/utils/Updater.kt): GitHub Releases update checker
+- [libs.versions.toml](https://github.com/CoderBhoid/mercury-music/blob/main/gradle/libs.versions.toml): Dependency version catalog
+
+## Upstream and maintainer
+
+- [Sednium Technologies](https://www.sednium.com/): Maintainer organization
+- [CoderBhoid](https://github.com/CoderBhoid): Primary repository maintainer
+- [GitHub Issues](https://github.com/CoderBhoid/mercury-music/issues): Bug reports and feature requests
+- [Metrolist](https://github.com/MetrolistGroup/Metrolist): Upstream GPL-3.0 base project
